@@ -1,0 +1,2 @@
+# Matrix_multiplication_accelerator_of_memristor_cross_array_based_on_FPGA
+基于FPGA的忆阻器交叉阵列矩阵乘法加速器。本项目实现了VTEAM忆阻器模型的Verilog建模与4x4交叉阵列设计，通过UART串口完成权重与输入向量加载。包含完整的RTL代码、Testbench及MATLAB软硬协同验证脚本，支持存算一体化仿真与动态权重调整逻辑。
